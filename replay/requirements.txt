@@ -1,0 +1,6 @@
+# Tested with Python 3.12.0 on Windows x86-64
+numpy==1.26.4
+pandas==2.3.3
+rdkit==2026.3.3
+scipy==1.17.1
+# Optional registry extraction in prepare_inputs.py additionally used pyarrow==17.0.0

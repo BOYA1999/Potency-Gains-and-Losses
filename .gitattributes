@@ -1,0 +1,2 @@
+replay/** text eol=lf
+replay/results/*.csv -text

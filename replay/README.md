@@ -1,28 +1,42 @@
-# Replaying the fluorine scan analyses
+# Fluorine scan analysis guide
 
-These files reproduce the new R13 numerical analyses from filtered activity records and frozen model contrasts. All comparisons are retrospective. The older labels R8, R9 and R12 identify data and analysis stages. The package includes the inputs required for this replay. No network connection, database server, model weights, graphics tools or GPU is used during the calculation.
+This directory contains the filtered measurements, frozen model contrasts and scripts for the retrospective analyses. See the [repository homepage](../README.md) for Windows, macOS and Linux setup instructions.
 
 ## Quick start
 
-Unpack the archive, change to the directory containing run.py and use a Python environment with the packages listed in requirements.txt. The tested environment was Python 3.12.0 on Windows x86-64, NumPy 1.26.4, pandas 2.3.3, RDKit 2026.03.3 and SciPy 1.17.1. Preparing a new environment requires access to compatible distributions of these packages.
+Open a terminal in the `replay/` directory with your Python 3.12 environment active. Install the dependencies once. The calculation then runs offline on a CPU.
 
-```bash
+```sh
+python -m pip install -r requirements.txt
 python -B run.py
 ```
+
+The reference environment used Python 3.12.0 on Windows x86-64, NumPy 1.26.4, pandas 2.3.3, RDKit 2026.03.3 and SciPy 1.17.1.
 
 The script checks the 14 input checksums, recalculates all 19 CSV tables into `recalculated/` and compares them with the copies in `results/`. The latter stay untouched. Repeated runs replace the recalculated CSVs. Use `--out DIR` for a separate destination. Keep Python assertions enabled. Use `python -B run.py --exact` to require byte identity. The default accepts numeric differences within a relative tolerance of 1e-7 and absolute tolerance of 1e-8, with identical row and field order. Floating-point libraries and toolkit versions can affect exact comparisons. Prefer the pinned versions. SHA256SUMS.txt covers the files as distributed, excluding the checksum list itself.
 
 ## Measurements and identifiers
 
-The series key combines panel, doc and block. Preserve document and block identifiers as strings. A series fixes the assay, target, endpoint and hydrogen-capped isomeric parent. An asterisk in the context marks the position of substitution. H, F and Cl denote log potencies at the parent and the two analogues. The atom code C denotes terminal methyl at an aromatic carbon. Potency is expressed as 9 minus the base-10 logarithm of the measured concentration in nM. A higher value indicates greater potency.
+The series key combines `panel`, `doc` and `block`. Preserve document and block identifiers as strings. A series fixes the assay, target, endpoint and hydrogen-capped isomeric parent. An asterisk in the context marks the position of substitution. H, F and Cl denote log potencies at the parent and the two analogues. The atom code C denotes terminal methyl at an aromatic carbon. Potency is expressed as 9 minus the base-10 logarithm of the measured concentration in nM. A higher value indicates greater potency.
 
 Each human set_id belongs to one data source. Match ChEMBL IDs to chembl_sets.csv and human patent IDs to patent_sets.csv. Numeric document, assay and activity keys are retained where available. Some ChEMBL fields use public CHEMBL accessions. The patent reaction set identifiers and entry DOIs are carried in the registry or measurement extract. The patent sequence field stores a grouping digest. The files contain no protein sequence strings or pretrained checkpoints.
 
-The five panels are human ChEMBL through 2020 (ChEMBL_early), later human ChEMBL (ChEMBL_later), human patents (Patents_R8), mouse and rat binding assays (Rodent_B) and other mammalian binding assays (Mammal_B). Missing values are left blank. The same structure can appear in more than one assay.
+| Panel | Records |
+|---|---|
+| `ChEMBL_early` | Human ChEMBL through 2020 |
+| `ChEMBL_later` | Later human ChEMBL |
+| `Patents_human` | Human patent assays from BindingDB |
+| `Rodent_B` | Mouse and rat binding assays |
+| `Mammal_B` | Other mammalian binding assays |
+
+Missing values are blank. The same structure can appear in more than one assay. When comparing a separately archived copy with this checkout, match the patent cohort using `panel` or the corresponding `train` and `test` values. Do not join tables by row number alone.
+
+- `expanded_sites.csv` uses `in_paired_set` for membership in the original set of positions with both F and Cl measurements.
+- In `expanded_summary.csv`, `question = paired_choice_full_benchmark` keeps the original choice and uniform comparator but updates the benchmark using all measured F positions. The `same_unique_leader` row restricts the analysis to series where the same fluoro position remains the unique leader.
 
 ## Input provenance
 
-See inputs/inputs_manifest.csv for names, row counts, SHA-256 digests and source files.
+See the [input manifest](inputs/inputs_manifest.csv) for filenames, row counts, SHA-256 digests and sources. The `origin` column records the source collection and file. The extra registries are needed only for the [optional extraction](#optional-input-extraction).
 
 | Inputs in inputs/ | Contents and selection |
 |---|---|
@@ -41,7 +55,7 @@ All rate differences are in fractions. Multiply by 100 for percentage points. Th
 | Outputs in results/ | Reproduction and interpretation |
 |---|---|
 | decision_by_series.csv, decision_summary.csv | check.py reselects the unique strongest F at complete positions. In a series with a measured parent, the reference is the better of H and this F, or H alone for sensitivity. Risk reduction is the exact uniform loss probability minus the selected loss indicator. Success increase uses the reverse subtraction for gains. The continuous advantage is the sum of avoided shortfall and added surplus. The selected F, margin and uniform fields preserve the 12-significant-digit format of the source decision table. |
-| expanded_sites.csv, expanded_by_series.csv, expanded_summary.csv | expand.py restores additional measured positions for the same later human and patent series. The original overlap screens are not reapplied at these extra positions. The in_R12 flag marks the original complete menu. The R12_choice_expanded_start row keeps the original selection and uniform menu, with the reference updated using all observed F positions. Another row retains only series with the same unique leader. The flow counts before the series field describe the full original panel for both rows. |
+| expanded_sites.csv, expanded_by_series.csv, expanded_summary.csv | expand.py restores additional measured positions for the same later human and patent series. The original overlap screens are not reapplied at these extra positions. See the [field definitions](#measurements-and-identifiers) for the two comparisons. Flow counts before the `series` field describe the full original panel in both rows. |
 | bounds_by_series.csv, bounds_summary.csv | The full menu consists of every measured F position in each retained series, whether Cl was measured there or not. The weight for a gain at a position is its selection indicator minus 1/k for k positions. The weight for protection against loss is its negative. Each missing event contributes the smaller or larger of zero and the weight to the respective endpoint. The two events are bounded separately. These are fixed-sample limits. The attached bootstrap intervals concern single endpoints. Observed event counts exclude missing selected outcomes. |
 | rank_by_series.csv, rank_sensitivity.csv, wide_target_filter.csv | check.py compares positions separated by at least 0.30 log units in F, awards tied chlorides half a point and averages within series. It calculates the local topology comparator from the number of adjacent substituted ring atoms. Historical novelty is relative to the 28,901 matched sets or the early complete series as specified. verify.py repeats exclusion against the larger list of historical target IDs. These are overlapping subsets. |
 | strict_joint.csv, strict_joint_checked.csv | The intersection of ranking, one-choice eligibility and absence of the target and Murcko scaffold in historical matched sets. The checked version also gives the gain of the original selection after expanding the starting benchmark. Here gain is a continuous log difference. In decision_by_series.csv it is an event indicator. |
@@ -54,9 +68,20 @@ The PUBLICATION restriction uses ChEMBL document types from baseline/results/cro
 
 ## Validation and boundaries
 
-The compact workflow independently rebuilds position choices and the topology comparison from the measurements. Its first 18 outputs matched the original full-registry follow-up CSVs byte for byte in the tested environment. verify.py checks 467 later ChEMBL scaffold assignments, key selection and ranking counts, and the lower and upper endpoints at 0.30 log units by enumerating every missing-event assignment within each of 284 series. The recorded files retain blank cells for unavailable outcomes. Bounds describe the retained menus only. Neither an unreported F position nor an unpublished series can be recovered by this procedure.
+The compact workflow independently rebuilds position choices and the topology comparison from the measurements. All 19 regenerated CSV files matched the reference tables byte for byte in the tested environment. verify.py checks 467 later ChEMBL scaffold assignments, key selection and ranking counts, and the lower and upper endpoints at 0.30 log units by enumerating every missing-event assignment within each of 284 series. The recorded files retain blank cells for unavailable outcomes. Bounds describe the retained menus only. Neither an unreported F position nor an unpublished series can be recovered by this procedure.
 
-The analyses start after database filtering, structure normalization, archival scoring and site enumeration. The companion Supporting_Data_R10.zip documents earlier screens and model settings. It is unnecessary for the default replay. Rebuilding the compact inputs from previous source registries is an optional separate step. It requires an unpacked R10 data tree containing source/Supporting_Data_R8.zip, the ChEMBL site registry, the filtered BindingDB patent registry and its normalization map. These three larger source files are outside this archive. The extraction used PyArrow 17.0.0. Given all four resources, run the following command with their actual locations and a fresh destination.
+The analyses start after database filtering, structure normalization, archival scoring and site enumeration. Running `run.py` requires only this directory and the listed dependencies.
+
+## Optional input extraction
+
+Use [prepare_inputs.py](prepare_inputs.py) only to rebuild the compact inputs from separately obtained upstream data. Install `pyarrow==17.0.0` in addition to the replay dependencies. The following four resources are required.
+
+- `--data` points to the extracted supporting-data subdirectory containing `03_data_interaction/`, the model score folder and `source/`. The script locates the positional reference table, score contrasts and nested site archive by their file patterns. Each must have exactly one match.
+- `--registry` specifies the filtered ChEMBL site registry in Parquet format.
+- `--patents` specifies the filtered BindingDB patent registry in Parquet format.
+- `--normalization` specifies the tab-separated normalization map for patent structures.
+
+The three registry and mapping files are outside this repository. The extractor recognizes historical patent-panel labels and writes the current `Patents_human` value. From `replay/`, replace the example paths with the actual locations and use a new output directory.
 
 ```bash
 python -B prepare_inputs.py --data DATA_TREE --registry registry.parquet --patents patents.parquet --normalization normalization.tsv --out NEW_EXTRACTS

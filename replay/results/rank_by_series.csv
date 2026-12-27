@@ -654,60 +654,60 @@ Mammal_B,CHEMBL5030530,25,1,0.104661834738,1,CHEMBL5763,CC(C)=CCOc1ccc2c(c1)OC(c
 Mammal_B,CHEMBL5143529,26,1,0.238226106084,1,CHEMBL5763,O=C(CNc1ccccc1)Nc1ccc(-c2nc(-c3ccnc(Nc4ccc(OC(F)(F)F)cc4)c3)no2)cc1,,,,0.5,1
 Mammal_B,CHEMBL5335825,27,0.666666666667,0.0949010254173,3,CHEMBL5763,O=C(NCCCCCNc1c2c(nc3ccccc13)CCCC2)C1CCN(C(=O)c2ccccc2)CC1,,,,0.166666666667,2
 Mammal_B,CHEMBL5500369,29,1,0.564117552619,2,CHEMBL3649,N#Cc1cn(Cc2ccccc2)c2ccc(-c3cc(C(=O)O)no3)cc12,,,,0.75,2
-Patents_R8,US11866430,549,1,1.516629796,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3cccc(O)c3)CC2)c2nc(Cl)ccc21,,,,1,1
-Patents_R8,US11866430,551,1,0.584456337215,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3)CC2)c2nc(Cl)ccc21,,,,0,2
-Patents_R8,US11866430,553,0.5,0.358626535961,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3O)CC2)c2nc(Br)ccc21,,,,-0.25,1
-Patents_R8,US11866430,554,0,-0.491578949721,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3O)CC2)c2nc(Cl)ccc21,,,,-0.75,0
-Patents_R8,US11964953,25,1,0.860746985302,1,Diacylglycerol kinase zeta,CC(C(N)=O)N(c1ccc(OC(F)(F)F)cc1)c1nc(N)c(C(=O)c2ccccc2)s1,,,,0.5,1
-Patents_R8,US11964973,541,1,0.184524426593,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(Oc3ccccc3)CC2)c2nc(Cl)ccc21,,,,0,1
-Patents_R8,US11970474,358,1,1.6484287339,1,N-glycosylase/DNA lyase,COc1cccc(NC(=O)[C@H]2CC[C@@H](n3c(=O)[nH]c4c(Br)cccc43)CC2)c1,,,,1,1
-Patents_R8,US11976059,675,1,1.41300375511,1,"Epidermal growth factor receptor [L858R,T790M,C797S]",O=C1c2ccccc2CN1C(c1nc2ccccc2[nH]1)c1ccccc1O,,,,0.5,1
-Patents_R8,US11987588,242,1,0.091269745656,1,Beta-3 adrenergic receptor,CNS(=O)(=O)c1cccc(OC[C@@H](O)CNC2COC3(CCN(S(=O)(=O)c4ccccc4)CC3)C2)c1,,,,0.5,1
-Patents_R8,US11987588,243,1,0.355161521829,1,Beta-3 adrenergic receptor,CNS(=O)(=O)c1cccc(OC[C@@H](O)CNC2COC3(CCN(S(=O)(=O)c4ccccc4Cl)CC3)C2)c1,,,,0.5,1
-Patents_R8,US11998539,543,1,0.268845312293,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(c3ccccc3)CC2)c2ccccc21,,,,0.5,1
-Patents_R8,US11998539,544,1,1.66066228765,3,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(c3nc4ccccc4o3)CC2)c2ccccc21,,,,0,3
-Patents_R8,US11999723,660,0,-0.376750709602,1,Macrophage migration inhibitory factor,O=C(O)c1cc(-c2cn[nH]c2)ccc1Oc1ccccc1,,,,-0.5,0
-Patents_R8,US12011444,103,0,-0.280826609576,1,Prostaglandin E2 receptor EP2 subtype,CCCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
-Patents_R8,US12011444,104,0,-0.318758762624,1,Prostaglandin E2 receptor EP4 subtype,CCCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
-Patents_R8,US12011444,116,0,-0.066946789631,1,Prostaglandin E2 receptor EP2 subtype,CCCc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)cc(F)c1C(=O)O,,,,-1,0
-Patents_R8,US12011444,119,0,-0.39608800381,1,Prostaglandin E2 receptor EP4 subtype,CCCc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
-Patents_R8,US12011444,140,1,0.47712125472,1,Prostaglandin E2 receptor EP2 subtype,CCNc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,0.5,1
-Patents_R8,US12011444,141,1,0.635792963262,1,Prostaglandin E2 receptor EP4 subtype,CCNc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,0.5,1
-Patents_R8,US12011444,156,1,1.48572142648,1,Prostaglandin E2 receptor EP2 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)ccc(F)c43)ncn2)ccc1C(=O)O,,,,0.5,1
-Patents_R8,US12011444,157,1,0.836582189092,1,Prostaglandin E2 receptor EP4 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)ccc(F)c43)ncn2)ccc1C(=O)O,,,,0.5,1
-Patents_R8,US12011444,165,0.5,-0.0841674897895,2,Prostaglandin E2 receptor EP4 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.25,1
-Patents_R8,US12011444,166,0,-0.176091259056,1,Prostaglandin E2 receptor EP2 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)sc1C(=O)O,,,,-1,0
-Patents_R8,US12071425,678,1,0.176091259056,1,Serine/threonine-protein kinase/endoribonuclease IRE1,O=S(=O)(Cc1ccccc1F)Nc1c(F)cc(Oc2ncccc2-c2ccnc(N[C@@H]3CNC[C@@H](F)C3)n2)c(F)c1F,,,,1,1
-Patents_R8,US12268687,570,1,1.17609125906,1,Stearoyl-CoA desaturase,Cn1nc(NC(=O)N2CCC(Cc3cccc(F)c3)CC2)ccc1=O,,,,0,1
-Patents_R8,US12268687,571,1,1.21748394421,1,Stearoyl-CoA desaturase 5,Cn1nc(NC(=O)N2CCC(Cc3cccc(F)c3)CC2)ccc1=O,,,,0,1
-Patents_R8,US12338237,325,0,-0.692656162346,1,Ceramide glucosyltransferase,COc1ccc(-c2ccc3c(c2)CCC(C)(C)C3NC(=O)O[C@H]2CN3CCC2CC3)cc1,,,,-0.5,0
-Patents_R8,US12414952,471,1,1.58680749447,3,Adenosine receptor A2a,Cc1c(-c2ccccc2F)nc(N)c2nc(Cc3ccccc3)nn12,,,,0.5,3
-Patents_R8,US12441703,472,0,-0.070581074286,1,Sodium channel protein type 10 subunit alpha,Cc1c(C(F)(F)F)ccc(Oc2ccc(OC(F)(F)F)cc2)c1C(=O)Nc1ccnc(C(N)=O)c1,,,,-0.5,0
-Patents_R8,US12473289,391,1,0.33915469781,1,Acyl-CoA (8-3)-desaturase,COc1ccn2c(=O)c(-c3cnn(CC(F)(F)C(F)(F)F)c3)c(C(F)(F)F)nc2c1,,,,0,1
-Patents_R8,US12509424,499,1,0.823416901004,2,Platelet-derived growth factor subunit B,Cc1ccc(C(=O)N[C@H]2CCCC[C@@H]2O)cc1NC(=O)c1cncc(-c2ccccc2)c1,,,,0,2
-Patents_R8,US12540134,442,0,-1.02717883116,2,Alpha-2C adrenergic receptor,C[C@@H]1CCCN(C2CCN(c3ncc(C(=O)NCc4ccccc4)s3)CC2)C1,,,,-0.75,0
-Patents_R8,US20240000767,443,0,-1.02717883116,2,Alpha-2C adrenergic receptor,C[C@@H]1CCCN(C2CCN(c3ncc(C(=O)NCc4ccccc4)s3)CC2)C1,,,,-0.75,0
-Patents_R8,US20240025919,488,1,0.230448921378,1,GTPase KRas [G12D],Cc1cc(N)cc(-c2nc3c4c(nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c2F)N2C[C@H]4CC[C@H](N4)[C@H]2[C@H](C)O3)c1C(F)(F)F,,,,0.5,1
-Patents_R8,US20240043427,693,0,-0.168163890654,1,5'-nucleotidase,O=c1[nH]cc(-c2cc(NCCc3ccccc3)c3nccn3n2)c(=O)[nH]1,,,,-0.5,0
-Patents_R8,US20240043427,695,1,0.407181711519,2,5'-nucleotidase,O=c1[nH]cc(-c2cc([C@H]3C[C@@H]3c3ccc4cnn(CC(F)(F)F)c4c3)c3nccn3n2)c(=O)[nH]1,,,,0.5,2
-Patents_R8,US20240150293,435,1,0.66953224319,1,Induced myeloid leukemia cell differentiation protein Mcl-1,C[C@@H](COc1ccnc2c1[C@H](C)CCC2)C[C@H]1Cc2ccccc2[C@]12CC[C@@](Nc1cccc(Cl)c1)(C(=O)O)CC2,,,,0,1
-Patents_R8,US20240199558,44,1,0.973704987884,2,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,1,2
-Patents_R8,US20240199558,48,1,0.756547360668,2,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,0.75,2
-Patents_R8,US20240299360,458,1,1.17609125906,1,A disintegrin and metalloproteinase with thrombospondin motifs 4,C[C@H]1CN(C(=O)CC[C@@]2(C3CC3)NC(=O)NC2=O)CCc2ccc(Cl)cc21,,,,0,1
-Patents_R8,US20240335442,170,1,0.226604952922,2,Sodium channel protein type 8 subunit alpha,CCOc1ccc(-c2cncc(C(=O)N/N=C/c3cccc(OC)c3)n2)cc1,,,,0.25,2
-Patents_R8,US20240335442,327,1,0.578946536643,1,Sodium channel protein type 8 subunit alpha,COc1ccc(-c2cncc(C(=O)N/N=C/c3ccccc3)n2)cc1,,,,1,1
-Patents_R8,US20240335442,328,1,0.695152818169,1,Sodium channel protein type 9 subunit alpha,COc1ccc(-c2cncc(C(=O)N/N=C/c3ccccc3)n2)cc1,,,,1,1
-Patents_R8,US20250122223,461,0.5,-0.0920477192365,2,Ubiquitin carboxyl-terminal hydrolase 7,C[C@H]1CN[C@H](c2ccc(-n3c(Cl)cc4c(=O)n(CC5(O)CCN(C(=O)c6ccccc6)CC5)cnc43)cc2)CO1,,,,0.25,1
-Patents_R8,US20260062412,624,1,1.7928745072,1,Myelin transcription factor 1,Nc1c(-c2cccc3[nH]ncc23)c2cc(Cl)ccc2[nH]c1=O,,,,1,1
-Patents_R8,US20260085062,634,1,0.966332858246,1,Dual specificity protein kinase CLK2,O=C(CCNCc1ccc(OC(F)(F)F)c(Cl)c1)NCCCNc1cc(-c2ccncc2)cc2[nH]ncc12,,,,1,1
-Patents_R8,US20260092074,595,1,0.30825636009,1,"Cytochrome P450 11B1, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3C(=O)c2ccccc2)cc1,,,,0.5,1
-Patents_R8,US20260092074,596,1,0.24033215531,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3C(=O)c2ccccc2)cc1,,,,0.5,1
-Patents_R8,US20260092074,598,0,-0.079181246048,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3S(=O)(=O)c2ccccc2)cc1,,,,-0.5,0
-Patents_R8,US20260092074,599,1,0.740362689494,1,"Cytochrome P450 11B1, mitochondrial",N#Cc1ccc(-c2cncc3c2OCCN3S(=O)(=O)c2ccccc2)cc1,,,,0.5,1
-Patents_R8,US20260092074,602,1,0.698970004332,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2SCCN3S(=O)(=O)c2ccccc2)cc1,,,,0.5,1
-Patents_R8,US20260092074,604,0.5,0,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2ccn3S(=O)(=O)c2ccccc2)cc1,,,,0,0
-Patents_R8,WO2024083933,45,1,0.709070331241,1,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,1,1
-Patents_R8,WO2024083933,49,0,-0.023912157405,1,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,-1,0
+Patents_human,US11866430,549,1,1.516629796,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3cccc(O)c3)CC2)c2nc(Cl)ccc21,,,,1,1
+Patents_human,US11866430,551,1,0.584456337215,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3)CC2)c2nc(Cl)ccc21,,,,0,2
+Patents_human,US11866430,553,0.5,0.358626535961,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3O)CC2)c2nc(Br)ccc21,,,,-0.25,1
+Patents_human,US11866430,554,0,-0.491578949721,2,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCN(Cc3ccccc3O)CC2)c2nc(Cl)ccc21,,,,-0.75,0
+Patents_human,US11964953,25,1,0.860746985302,1,Diacylglycerol kinase zeta,CC(C(N)=O)N(c1ccc(OC(F)(F)F)cc1)c1nc(N)c(C(=O)c2ccccc2)s1,,,,0.5,1
+Patents_human,US11964973,541,1,0.184524426593,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(Oc3ccccc3)CC2)c2nc(Cl)ccc21,,,,0,1
+Patents_human,US11970474,358,1,1.6484287339,1,N-glycosylase/DNA lyase,COc1cccc(NC(=O)[C@H]2CC[C@@H](n3c(=O)[nH]c4c(Br)cccc43)CC2)c1,,,,1,1
+Patents_human,US11976059,675,1,1.41300375511,1,"Epidermal growth factor receptor [L858R,T790M,C797S]",O=C1c2ccccc2CN1C(c1nc2ccccc2[nH]1)c1ccccc1O,,,,0.5,1
+Patents_human,US11987588,242,1,0.091269745656,1,Beta-3 adrenergic receptor,CNS(=O)(=O)c1cccc(OC[C@@H](O)CNC2COC3(CCN(S(=O)(=O)c4ccccc4)CC3)C2)c1,,,,0.5,1
+Patents_human,US11987588,243,1,0.355161521829,1,Beta-3 adrenergic receptor,CNS(=O)(=O)c1cccc(OC[C@@H](O)CNC2COC3(CCN(S(=O)(=O)c4ccccc4Cl)CC3)C2)c1,,,,0.5,1
+Patents_human,US11998539,543,1,0.268845312293,1,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(c3ccccc3)CC2)c2ccccc21,,,,0.5,1
+Patents_human,US11998539,544,1,1.66066228765,3,Diacylglycerol kinase alpha,Cn1c(=O)c(C#N)c(N2CCC(c3nc4ccccc4o3)CC2)c2ccccc21,,,,0,3
+Patents_human,US11999723,660,0,-0.376750709602,1,Macrophage migration inhibitory factor,O=C(O)c1cc(-c2cn[nH]c2)ccc1Oc1ccccc1,,,,-0.5,0
+Patents_human,US12011444,103,0,-0.280826609576,1,Prostaglandin E2 receptor EP2 subtype,CCCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
+Patents_human,US12011444,104,0,-0.318758762624,1,Prostaglandin E2 receptor EP4 subtype,CCCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
+Patents_human,US12011444,116,0,-0.066946789631,1,Prostaglandin E2 receptor EP2 subtype,CCCc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)cc(F)c1C(=O)O,,,,-1,0
+Patents_human,US12011444,119,0,-0.39608800381,1,Prostaglandin E2 receptor EP4 subtype,CCCc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.5,0
+Patents_human,US12011444,140,1,0.47712125472,1,Prostaglandin E2 receptor EP2 subtype,CCNc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,0.5,1
+Patents_human,US12011444,141,1,0.635792963262,1,Prostaglandin E2 receptor EP4 subtype,CCNc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,0.5,1
+Patents_human,US12011444,156,1,1.48572142648,1,Prostaglandin E2 receptor EP2 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)ccc(F)c43)ncn2)ccc1C(=O)O,,,,0.5,1
+Patents_human,US12011444,157,1,0.836582189092,1,Prostaglandin E2 receptor EP4 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)ccc(F)c43)ncn2)ccc1C(=O)O,,,,0.5,1
+Patents_human,US12011444,165,0.5,-0.0841674897895,2,Prostaglandin E2 receptor EP4 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)ccc1C(=O)O,,,,-0.25,1
+Patents_human,US12011444,166,0,-0.176091259056,1,Prostaglandin E2 receptor EP2 subtype,CCOc1cc(-c2cc(NCCn3c(C)cc4c(OC)cccc43)ncn2)sc1C(=O)O,,,,-1,0
+Patents_human,US12071425,678,1,0.176091259056,1,Serine/threonine-protein kinase/endoribonuclease IRE1,O=S(=O)(Cc1ccccc1F)Nc1c(F)cc(Oc2ncccc2-c2ccnc(N[C@@H]3CNC[C@@H](F)C3)n2)c(F)c1F,,,,1,1
+Patents_human,US12268687,570,1,1.17609125906,1,Stearoyl-CoA desaturase,Cn1nc(NC(=O)N2CCC(Cc3cccc(F)c3)CC2)ccc1=O,,,,0,1
+Patents_human,US12268687,571,1,1.21748394421,1,Stearoyl-CoA desaturase 5,Cn1nc(NC(=O)N2CCC(Cc3cccc(F)c3)CC2)ccc1=O,,,,0,1
+Patents_human,US12338237,325,0,-0.692656162346,1,Ceramide glucosyltransferase,COc1ccc(-c2ccc3c(c2)CCC(C)(C)C3NC(=O)O[C@H]2CN3CCC2CC3)cc1,,,,-0.5,0
+Patents_human,US12414952,471,1,1.58680749447,3,Adenosine receptor A2a,Cc1c(-c2ccccc2F)nc(N)c2nc(Cc3ccccc3)nn12,,,,0.5,3
+Patents_human,US12441703,472,0,-0.070581074286,1,Sodium channel protein type 10 subunit alpha,Cc1c(C(F)(F)F)ccc(Oc2ccc(OC(F)(F)F)cc2)c1C(=O)Nc1ccnc(C(N)=O)c1,,,,-0.5,0
+Patents_human,US12473289,391,1,0.33915469781,1,Acyl-CoA (8-3)-desaturase,COc1ccn2c(=O)c(-c3cnn(CC(F)(F)C(F)(F)F)c3)c(C(F)(F)F)nc2c1,,,,0,1
+Patents_human,US12509424,499,1,0.823416901004,2,Platelet-derived growth factor subunit B,Cc1ccc(C(=O)N[C@H]2CCCC[C@@H]2O)cc1NC(=O)c1cncc(-c2ccccc2)c1,,,,0,2
+Patents_human,US12540134,442,0,-1.02717883116,2,Alpha-2C adrenergic receptor,C[C@@H]1CCCN(C2CCN(c3ncc(C(=O)NCc4ccccc4)s3)CC2)C1,,,,-0.75,0
+Patents_human,US20240000767,443,0,-1.02717883116,2,Alpha-2C adrenergic receptor,C[C@@H]1CCCN(C2CCN(c3ncc(C(=O)NCc4ccccc4)s3)CC2)C1,,,,-0.75,0
+Patents_human,US20240025919,488,1,0.230448921378,1,GTPase KRas [G12D],Cc1cc(N)cc(-c2nc3c4c(nc(OC[C@@]56CCCN5C[C@H](F)C6)nc4c2F)N2C[C@H]4CC[C@H](N4)[C@H]2[C@H](C)O3)c1C(F)(F)F,,,,0.5,1
+Patents_human,US20240043427,693,0,-0.168163890654,1,5'-nucleotidase,O=c1[nH]cc(-c2cc(NCCc3ccccc3)c3nccn3n2)c(=O)[nH]1,,,,-0.5,0
+Patents_human,US20240043427,695,1,0.407181711519,2,5'-nucleotidase,O=c1[nH]cc(-c2cc([C@H]3C[C@@H]3c3ccc4cnn(CC(F)(F)F)c4c3)c3nccn3n2)c(=O)[nH]1,,,,0.5,2
+Patents_human,US20240150293,435,1,0.66953224319,1,Induced myeloid leukemia cell differentiation protein Mcl-1,C[C@@H](COc1ccnc2c1[C@H](C)CCC2)C[C@H]1Cc2ccccc2[C@]12CC[C@@](Nc1cccc(Cl)c1)(C(=O)O)CC2,,,,0,1
+Patents_human,US20240199558,44,1,0.973704987884,2,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,1,2
+Patents_human,US20240199558,48,1,0.756547360668,2,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,0.75,2
+Patents_human,US20240299360,458,1,1.17609125906,1,A disintegrin and metalloproteinase with thrombospondin motifs 4,C[C@H]1CN(C(=O)CC[C@@]2(C3CC3)NC(=O)NC2=O)CCc2ccc(Cl)cc21,,,,0,1
+Patents_human,US20240335442,170,1,0.226604952922,2,Sodium channel protein type 8 subunit alpha,CCOc1ccc(-c2cncc(C(=O)N/N=C/c3cccc(OC)c3)n2)cc1,,,,0.25,2
+Patents_human,US20240335442,327,1,0.578946536643,1,Sodium channel protein type 8 subunit alpha,COc1ccc(-c2cncc(C(=O)N/N=C/c3ccccc3)n2)cc1,,,,1,1
+Patents_human,US20240335442,328,1,0.695152818169,1,Sodium channel protein type 9 subunit alpha,COc1ccc(-c2cncc(C(=O)N/N=C/c3ccccc3)n2)cc1,,,,1,1
+Patents_human,US20250122223,461,0.5,-0.0920477192365,2,Ubiquitin carboxyl-terminal hydrolase 7,C[C@H]1CN[C@H](c2ccc(-n3c(Cl)cc4c(=O)n(CC5(O)CCN(C(=O)c6ccccc6)CC5)cnc43)cc2)CO1,,,,0.25,1
+Patents_human,US20260062412,624,1,1.7928745072,1,Myelin transcription factor 1,Nc1c(-c2cccc3[nH]ncc23)c2cc(Cl)ccc2[nH]c1=O,,,,1,1
+Patents_human,US20260085062,634,1,0.966332858246,1,Dual specificity protein kinase CLK2,O=C(CCNCc1ccc(OC(F)(F)F)c(Cl)c1)NCCCNc1cc(-c2ccncc2)cc2[nH]ncc12,,,,1,1
+Patents_human,US20260092074,595,1,0.30825636009,1,"Cytochrome P450 11B1, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3C(=O)c2ccccc2)cc1,,,,0.5,1
+Patents_human,US20260092074,596,1,0.24033215531,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3C(=O)c2ccccc2)cc1,,,,0.5,1
+Patents_human,US20260092074,598,0,-0.079181246048,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2CCN3S(=O)(=O)c2ccccc2)cc1,,,,-0.5,0
+Patents_human,US20260092074,599,1,0.740362689494,1,"Cytochrome P450 11B1, mitochondrial",N#Cc1ccc(-c2cncc3c2OCCN3S(=O)(=O)c2ccccc2)cc1,,,,0.5,1
+Patents_human,US20260092074,602,1,0.698970004332,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2SCCN3S(=O)(=O)c2ccccc2)cc1,,,,0.5,1
+Patents_human,US20260092074,604,0.5,0,1,"Cytochrome P450 11B2, mitochondrial",N#Cc1ccc(-c2cncc3c2ccn3S(=O)(=O)c2ccccc2)cc1,,,,0,0
+Patents_human,WO2024083933,45,1,0.709070331241,1,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,1,1
+Patents_human,WO2024083933,49,0,-0.023912157405,1,CX3C chemokine receptor 1,CC(C)C[C@H](CO)Nc1nc(C[C@H](C)c2ccccc2F)nc(NS(C)(=O)=O)n1,,,,-1,0
 Rodent_B,CHEMBL1151940,124,1,1.29556709996,1,CHEMBL3571,Cc1c(C(=O)NN2CCCCC2)nn(-c2ccccc2)c1-c1ccc(C2CC2)cc1,,,,1,1
 Rodent_B,CHEMBL1152852,125,1,2.78532983501,1,CHEMBL3602,O=c1oc2ccccc2n1CC1CCN(Cc2ccccc2)CC1,,,,0,1
 Rodent_B,CHEMBL1155961,130,1,0.018483405694,1,CHEMBL313,Cc1[nH]c2ccccc2c1C1CCN(CCCCn2c(=O)c(-c3ccccc3)c3n(c2=O)CCCC3)CC1,,,,0,1

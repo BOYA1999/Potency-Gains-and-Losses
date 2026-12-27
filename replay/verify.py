@@ -38,9 +38,9 @@ def main():
     assert t.new_core.eq(True).all()
     save(pd.DataFrame([dict(prior_targets=early.target_chembl_id.nunique(),**stats(t,['score','dCl']))]),'wide_target_filter')
     base=csv(OUT/'decision_by_series.csv')
-    assert base.groupby('panel').gain.sum().to_dict()=={'ChEMBL_early':149,'ChEMBL_later':35,'Patents_R8':12,'Rodent_B':6,'Mammal_B':0}
-    assert base.groupby('panel').size().to_dict()=={'ChEMBL_early':894,'ChEMBL_later':182,'Patents_R8':102,'Rodent_B':40,'Mammal_B':22}
+    assert base.groupby('panel').gain.sum().to_dict()=={'ChEMBL_early':149,'ChEMBL_later':35,'Patents_human':12,'Rodent_B':6,'Mammal_B':0}
+    assert base.groupby('panel').size().to_dict()=={'ChEMBL_early':894,'ChEMBL_later':182,'Patents_human':102,'Rodent_B':40,'Mammal_B':22}
     assert len(k)==104 and k.pairs.sum()==149 and round(k.score.mean()*100,1)==74.2
-    print('R12 counts, 467 scaffolds and the bounds for all 284 series checked.')
+    print('Series counts, 467 scaffolds and the bounds for all 284 series checked.')
 if __name__=='__main__':
     main()

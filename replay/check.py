@@ -126,7 +126,7 @@ def chemistry(raw):
     pm=csv(R/'patent_sets.csv')
     rows=[]
     for panel,g in ref.groupby('panel'):
-        x=pm if panel=='Patents_R8' else raw
+        x=pm if panel=='Patents_human' else raw
         wide=x[x.atom.isin(['F','Cl','C'])].pivot(index='set_id',columns='atom',values='pactivity')
         idx=wide.loc[g.set_id]
         for a in ['F','Cl']: assert np.allclose(g[a],idx[a],rtol=0,atol=1e-7)

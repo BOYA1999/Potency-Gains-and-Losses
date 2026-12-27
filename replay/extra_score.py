@@ -34,7 +34,7 @@ def run():
     q=q[q.gap>=.30-EPS].copy()
     q['score']=np.select([(q.Cl-q.Cl_other)>EPS,(q.Cl-q.Cl_other)<-EPS],[1.,0.],default=.5)
     q['vote']=np.sign(q[mods].to_numpy()-q[[k+'_other' for k in mods]].to_numpy()).mean(axis=1)
-    assert q.groupby('panel').size().to_dict()=={'ChEMBL_later':149,'Patents_R8':70}
+    assert q.groupby('panel').size().to_dict()=={'ChEMBL_later':149,'Patents_human':70}
     out=[]
     logs=[]
     for panel,test in q.groupby('panel'):

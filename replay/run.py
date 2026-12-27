@@ -1,4 +1,4 @@
-"""Replay all R13 numerical analyses and validate against the supplied tables."""
+"""Reproduce the fluorine scan analyses and compare them with the reference tables."""
 import argparse
 import hashlib
 import sys

@@ -14,7 +14,7 @@ def build():
     assert len(ch)==467
     pat=csv(R/'patent_assays.csv')
     extra=['assay','organism','accession','sequence']
-    pa=ref[ref.panel.eq('Patents_R8')].merge(pat[['set_id']+extra],on='set_id',validate='1:1')
+    pa=ref[ref.panel.eq('Patents_human')].merge(pat[['set_id']+extra],on='set_id',validate='1:1')
     assert len(pa)==234
     reg=csv(R/'chembl_registry.csv',dtype={'activity_ids':str})
     reg[identity]=reg[identity].astype(str)
@@ -45,8 +45,8 @@ def build():
         test=refx.merge(full,on=KEY+['context'],suffixes=('','_found'),validate='1:1')
         assert len(test)==len(refx)
         for k in ['F','Cl']: assert np.allclose(test[k],test[k+'_found'],rtol=0,atol=1e-7)
-        full=full.merge(refx[KEY+['context']].assign(in_R12=True),on=KEY+['context'],how='left',validate='1:1')
-        full['in_R12']=full.in_R12.eq(True)
+        full=full.merge(refx[KEY+['context']].assign(in_paired_set=True),on=KEY+['context'],how='left',validate='1:1')
+        full['in_paired_set']=full.in_paired_set.eq(True)
         both.append(full)
     return pd.concat(both,ignore_index=True)
 def limits(f,cut):
@@ -102,7 +102,7 @@ def analyze():
     rows=[]
     for p,h in x.groupby('panel'):
         b=h[h.sel]
-        for name,g in [('R12_choice_expanded_start',h),('same_unique_leader',h[h.same_unique_leader])]:
+        for name,g in [('paired_choice_full_benchmark',h),('same_unique_leader',h[h.same_unique_leader])]:
             t=decision(g,g.full_start,.30)
             rows.append(dict(panel=p,question=name,original_N=len(b),more_F=int(b.extra_F.sum()),more_Cl=int(b.extra_Cl.sum()),
                              raised_start=int(b.raised.sum()),higher_F=int((b.full_best_F>b.best_F+EPS).sum()),
